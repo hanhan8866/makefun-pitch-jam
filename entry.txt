@@ -1,0 +1,4 @@
+Ghost Shift
+You inherit a tiny parcel depot after closing — and the ghosts of the last three shifts never clocked out.
+Every run, the ghosts replay their best deliveries, but only one of them knows where the lost parcel is — chase the faster route, or play it safe.
+Each delivery either proves the depot wrong or gets you fired, and next time the ghosts will have learned from your mistakes.
